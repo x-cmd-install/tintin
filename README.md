@@ -48,12 +48,12 @@ Total: **68,897** lines of code across **72** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 0 | 6 |
-| last60d | 2026-10-18 | 0 | 2 | 1 | 0 | 0 | 8 |
-| 90d | 2026-09-18 | 0 | 4 | 1 | 8 | 3 | 9 |
-| last180d | 2026-06-20 | 0 | 13 | 1 | 13 | 8 | 51 |
-| 360d | 2025-12-22 | 2 | 15 | 1 | 14 | 8 | 58 |
-| last720d | 2024-12-27 | 4 | 17 | 1 | 18 | 8 | 83 |
+| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-19 | 0 | 2 | 1 | 0 | 0 | 8 |
+| 90d | 2026-09-19 | 0 | 2 | 1 | 8 | 3 | 9 |
+| last180d | 2026-06-21 | 0 | 13 | 1 | 13 | 8 | 51 |
+| 360d | 2025-12-23 | 2 | 15 | 1 | 14 | 8 | 58 |
+| last720d | 2024-12-28 | 4 | 17 | 1 | 18 | 8 | 83 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for tintin lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T04:14:49Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T03:35:38Z._
