@@ -14,11 +14,11 @@ x install tintin
 
 ## Code insight
 
-Total: **68,897** lines of code across **72** files in the top 5 languages.
+Total: **68,911** lines of code across **72** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 58,688 | 2,646 | 12,518 | 59 |
+| C | 58,702 | 2,646 | 12,521 | 59 |
 | Html | 5,667 | 0 | 975 | 3 |
 | CHeader | 4,293 | 241 | 860 | 6 |
 | Autoconf | 214 | 137 | 149 | 3 |
@@ -33,27 +33,27 @@ Total: **68,897** lines of code across **72** files in the top 5 languages.
 ## Release
 
 - **Latest**: `2.02.61` (2026-01-29)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-25
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 263 · **Forks**: 81 · **Open issues**: 106 · **Contributors**: 14
+- **Stars**: 263 · **Forks**: 82 · **Open issues**: 123 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 27 · **Open PRs**: 1 · **Closed issues**: 94 · **Open issues**: 12 · **Commits**: 142
+- **Releases**: 21 · **Merged PRs**: 27 · **Open PRs**: 2 · **Closed issues**: 94 · **Open issues**: 29 · **Commits**: 143
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-26 | 0 | 1 | 0 | 0 | 0 | 7 |
-| 90d | 2026-09-26 | 0 | 2 | 1 | 3 | 2 | 8 |
-| last180d | 2026-06-28 | 0 | 13 | 1 | 13 | 8 | 51 |
-| 360d | 2025-12-30 | 2 | 15 | 1 | 14 | 8 | 58 |
-| last720d | 2025-01-04 | 4 | 17 | 1 | 18 | 8 | 83 |
+| 30d | 2026-11-26 | 0 | 0 | 1 | 0 | 17 | 6 |
+| last60d | 2026-10-27 | 0 | 1 | 1 | 0 | 17 | 8 |
+| 90d | 2026-09-27 | 0 | 2 | 2 | 3 | 19 | 9 |
+| last180d | 2026-06-29 | 0 | 13 | 2 | 13 | 25 | 52 |
+| 360d | 2025-12-31 | 2 | 15 | 2 | 14 | 25 | 59 |
+| last720d | 2025-01-05 | 3 | 17 | 2 | 18 | 25 | 83 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for tintin lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T04:10:12Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T04:08:19Z._
