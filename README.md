@@ -38,22 +38,22 @@ Total: **68,911** lines of code across **72** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 263 · **Forks**: 82 · **Open issues**: 123 · **Contributors**: 14
+- **Stars**: 263 · **Forks**: 83 · **Open issues**: 123 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 27 · **Open PRs**: 2 · **Closed issues**: 94 · **Open issues**: 29 · **Commits**: 143
+- **Releases**: 21 · **Merged PRs**: 27 · **Open PRs**: 5 · **Closed issues**: 94 · **Open issues**: 29 · **Commits**: 143
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 1 | 0 | 17 | 6 |
-| last60d | 2026-10-28 | 0 | 1 | 1 | 0 | 17 | 8 |
-| 90d | 2026-09-28 | 0 | 2 | 2 | 3 | 19 | 9 |
-| last180d | 2026-06-30 | 0 | 13 | 2 | 13 | 25 | 52 |
-| 360d | 2026-01-01 | 2 | 15 | 2 | 14 | 25 | 56 |
-| last720d | 2025-01-06 | 3 | 17 | 2 | 18 | 25 | 83 |
+| 30d | 2026-11-28 | 0 | 0 | 4 | 0 | 17 | 6 |
+| last60d | 2026-10-29 | 0 | 1 | 4 | 0 | 17 | 8 |
+| 90d | 2026-09-29 | 0 | 2 | 5 | 0 | 17 | 9 |
+| last180d | 2026-07-01 | 0 | 13 | 5 | 13 | 25 | 52 |
+| 360d | 2026-01-02 | 2 | 15 | 5 | 14 | 25 | 56 |
+| last720d | 2025-01-07 | 3 | 17 | 5 | 18 | 25 | 83 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for tintin lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T03:50:26Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T04:15:39Z._
