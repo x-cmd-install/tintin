@@ -1,0 +1,132 @@
+about:
+  description: "TinTin++, aka tt++, is an extensible console MUD client."
+  license: LGPL-2.1
+  homepage: https://tintin.mudhalla.net
+  head: 56c6290
+  archived: false
+  latestVersion: "2.02.61"
+  latestRelease: "2.02.61"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T04:28:40Z
+timeline:
+  created: 2019-09-14
+  lastCommit: 2027-01-01
+  lastVersion: 2026-01-29
+  lastRelease: 2026-01-29
+  lastPrerelease: 
+popularity:
+  star: 263
+  watcher: 20
+  fork: 83
+  release: 21
+  contributor: 16
+  pullRequest: 67
+  issue: 123
+language:
+  C: 7474575
+  M4: 3803
+  Makefile: 2568
+totalBytes: 7480946
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 0
+    mergedPR: 2
+    openPR: 0
+    closedIssue: 6
+    openIssue: 11
+    commit: 25
+  last60d:
+    since: 2026-11-03
+    release: 0
+    mergedPR: 3
+    openPR: 0
+    closedIssue: 6
+    openIssue: 11
+    commit: 27
+  last90d:
+    since: 2026-10-04
+    release: 0
+    mergedPR: 4
+    openPR: 1
+    closedIssue: 6
+    openIssue: 11
+    commit: 28
+  last180d:
+    since: 2026-07-06
+    release: 0
+    mergedPR: 15
+    openPR: 1
+    closedIssue: 19
+    openIssue: 19
+    commit: 71
+  last360d:
+    since: 2026-01-07
+    release: 1
+    mergedPR: 17
+    openPR: 1
+    closedIssue: 19
+    openIssue: 19
+    commit: 75
+  last720d:
+    since: 2025-01-12
+    release: 3
+    mergedPR: 19
+    openPR: 1
+    closedIssue: 24
+    openIssue: 19
+    commit: 104
+total:
+  release: 21
+  mergedPR: 29
+  openPR: 1
+  closedIssue: 100
+  openIssue: 23
+  commit: 164
+---
+path: /home/runner/.x-repo/github.com/scandum/tintin
+collectedAt: 2027-01-02T04:28:41Z
+loc:
+  C:
+    code: 58877
+    comments: 2678
+    blanks: 12556
+    files: 59
+  Html:
+    code: 5667
+    comments: 0
+    blanks: 975
+    files: 3
+  CHeader:
+    code: 4294
+    comments: 241
+    blanks: 860
+    files: 6
+  Autoconf:
+    code: 214
+    comments: 137
+    blanks: 149
+    files: 3
+  Yaml:
+    code: 35
+    comments: 0
+    blanks: 5
+    files: 1
+  Markdown:
+    code: 0
+    comments: 25
+    blanks: 16
+    files: 1
+  Text:
+    code: 0
+    comments: 80
+    blanks: 33
+    files: 1
+total:
+  code: 69105
+  comments: 3161
+  blanks: 14594
+  files: 74
+---
+
+---
