@@ -14,11 +14,11 @@ x install tintin
 
 ## Code insight
 
-Total: **69,016** lines of code across **72** files in the top 5 languages.
+Total: **69,087** lines of code across **72** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 58,806 | 2,678 | 12,547 | 59 |
+| C | 58,877 | 2,678 | 12,556 | 59 |
 | Html | 5,667 | 0 | 975 | 3 |
 | CHeader | 4,294 | 241 | 860 | 6 |
 | Autoconf | 214 | 137 | 149 | 3 |
@@ -42,18 +42,18 @@ Total: **69,016** lines of code across **72** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 29 · **Open PRs**: 1 · **Closed issues**: 100 · **Open issues**: 23 · **Commits**: 162
+- **Releases**: 21 · **Merged PRs**: 29 · **Open PRs**: 1 · **Closed issues**: 100 · **Open issues**: 23 · **Commits**: 164
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 2 | 0 | 6 | 11 | 23 |
-| last60d | 2026-11-02 | 0 | 3 | 0 | 6 | 11 | 25 |
-| 90d | 2026-10-03 | 0 | 4 | 1 | 6 | 11 | 26 |
-| last180d | 2026-07-05 | 0 | 15 | 1 | 19 | 19 | 69 |
-| 360d | 2026-01-06 | 1 | 17 | 1 | 19 | 19 | 73 |
-| last720d | 2025-01-11 | 3 | 19 | 1 | 24 | 19 | 102 |
+| 30d | 2026-12-03 | 0 | 2 | 0 | 6 | 11 | 25 |
+| last60d | 2026-11-03 | 0 | 3 | 0 | 6 | 11 | 27 |
+| 90d | 2026-10-04 | 0 | 4 | 1 | 6 | 11 | 28 |
+| last180d | 2026-07-06 | 0 | 15 | 1 | 19 | 19 | 71 |
+| 360d | 2026-01-07 | 1 | 17 | 1 | 19 | 19 | 75 |
+| last720d | 2025-01-12 | 3 | 19 | 1 | 24 | 19 | 104 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for tintin lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T04:56:21Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T04:28:46Z._
